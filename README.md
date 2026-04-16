@@ -146,11 +146,9 @@ main thread                   philo threads
 | `./philo 4 200 205 200` | Philosopher dies |
 
 ```bash
-# Check for data races
-valgrind --tool=helgrind ./philo 5 800 200 200
 
 # Check for memory leaks
-valgrind --leak-check=full ./philo 5 800 200 200 5
+valgrind --leak-check=full ./philo 2 800 200 200 5
 ```
 
 ---
